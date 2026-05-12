@@ -1,0 +1,16 @@
+schema = 1
+id = "remember-recent-directory"
+name = "Remember recent directory"
+description = "Maintains ~/.omux/recent-directories from live pane directory changes."
+version = "0.1.0"
+license = "Apache-2.0"
+kind = "hook"
+
+[hook]
+name = "terminal-cwd-changed"
+category = "session"
+
+[files.handler]
+source = "10-remember-recent-directory"
+target = "10-remember-recent-directory"
+executable = true

@@ -1,0 +1,16 @@
+schema = 1
+id = "open-resolved-path"
+name = "Open resolved path"
+description = "Opens Command-clicked local paths in a configurable macOS editor app."
+version = "0.1.0"
+license = "Apache-2.0"
+kind = "hook"
+
+[hook]
+name = "terminal-text-activated"
+category = "input"
+
+[files.handler]
+source = "10-open-resolved-path"
+target = "10-open-resolved-path"
+executable = true

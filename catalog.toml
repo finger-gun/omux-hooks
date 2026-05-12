@@ -1,0 +1,41 @@
+schema = 1
+
+[packages.bootstrap-git-workspace]
+kind = "hook"
+name = "Bootstrap Git workspace"
+description = "Creates a read-only starter layout for Git workspaces."
+version = "0.1.0"
+path = "hooks/bootstrap-git-workspace/omux-hook.toml"
+tags = ["workspace", "git", "layout"]
+
+[packages.notify-on-failure]
+kind = "hook"
+name = "Notify on failure"
+description = "Raises an OpenMUX notification when a command exits nonzero."
+version = "0.1.0"
+path = "hooks/notify-on-failure/omux-hook.toml"
+tags = ["notifications", "command"]
+
+[packages.terminal-command-finished-helpers]
+kind = "hook"
+name = "Terminal command finished helpers"
+description = "Notifies on long commands and marks pane status after command completion."
+version = "0.1.0"
+path = "hooks/terminal-command-finished-helpers/omux-hook.toml"
+tags = ["notifications", "status", "command"]
+
+[packages.remember-recent-directory]
+kind = "hook"
+name = "Remember recent directory"
+description = "Maintains ~/.omux/recent-directories from live pane directory changes."
+version = "0.1.0"
+path = "hooks/remember-recent-directory/omux-hook.toml"
+tags = ["session", "directories"]
+
+[packages.open-resolved-path]
+kind = "hook"
+name = "Open resolved path"
+description = "Opens Command-clicked local paths in a configurable macOS editor app."
+version = "0.1.0"
+path = "hooks/open-resolved-path/omux-hook.toml"
+tags = ["input", "editor", "macos"]

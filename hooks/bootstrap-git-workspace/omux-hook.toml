@@ -1,0 +1,16 @@
+schema = 1
+id = "bootstrap-git-workspace"
+name = "Bootstrap Git workspace"
+description = "Creates a read-only starter layout for Git workspaces."
+version = "0.1.0"
+license = "Apache-2.0"
+kind = "hook"
+
+[hook]
+name = "workspace-opened"
+category = "lifecycle"
+
+[files.handler]
+source = "10-bootstrap-git-workspace"
+target = "10-bootstrap-git-workspace"
+executable = true

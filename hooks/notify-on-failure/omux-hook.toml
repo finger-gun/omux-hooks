@@ -1,0 +1,16 @@
+schema = 1
+id = "notify-on-failure"
+name = "Notify on failure"
+description = "Raises an OpenMUX notification when a command exits nonzero."
+version = "0.1.0"
+license = "Apache-2.0"
+kind = "hook"
+
+[hook]
+name = "command-failed"
+category = "command"
+
+[files.handler]
+source = "20-notify-on-failure"
+target = "20-notify-on-failure"
+executable = true

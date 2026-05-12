@@ -1,0 +1,21 @@
+schema = 1
+id = "terminal-command-finished-helpers"
+name = "Terminal command finished helpers"
+description = "Notifies on long commands and marks pane status after command completion."
+version = "0.1.0"
+license = "Apache-2.0"
+kind = "hook"
+
+[hook]
+name = "terminal-command-finished"
+category = "command"
+
+[files.notify-long-command]
+source = "30-notify-long-command"
+target = "30-notify-long-command"
+executable = true
+
+[files.mark-pane-status]
+source = "40-mark-pane-status"
+target = "40-mark-pane-status"
+executable = true
